@@ -9,7 +9,7 @@ import java.util.UUID;
 @Inheritance(strategy = InheritanceType.JOINED)
 @DiscriminatorColumn(name = "tipologia")
 
-public class Catalogo {
+public abstract class Catalogo {
 
     //ATTRIBUTI
 
