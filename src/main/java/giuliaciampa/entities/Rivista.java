@@ -2,8 +2,6 @@ package giuliaciampa.entities;
 
 import jakarta.persistence.*;
 
-import java.time.LocalDate;
-
 @Entity
 @Table(name = "riviste")
 
@@ -15,7 +13,7 @@ public class Rivista extends Catalogo {
 
     //COSTRUTTORE
 
-    public Rivista(String codiceISBN, String titolo, LocalDate annoPubblicazione, int numeroPagine, Periodicita periodicita) {
+    public Rivista(String codiceISBN, String titolo, int annoPubblicazione, int numeroPagine, Periodicita periodicita) {
         super(codiceISBN, titolo, annoPubblicazione, numeroPagine);
 
         this.periodicita = periodicita;

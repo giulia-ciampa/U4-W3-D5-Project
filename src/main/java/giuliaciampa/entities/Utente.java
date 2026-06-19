@@ -22,11 +22,11 @@ public class Utente {
     private String cognome;
 
     @Column(name = "numero_tessera", length = 16, unique = true, nullable = false)
-    private long numeroTessera;
+    private String numeroTessera;
 
     //COSTRUTTORE
 
-    public Utente(String nome, String cognome, long numeroTessera) {
+    public Utente(String nome, String cognome, String numeroTessera) {
         this.nome = nome;
         this.cognome = cognome;
         this.numeroTessera = numeroTessera;
@@ -51,7 +51,7 @@ public class Utente {
         return cognome;
     }
 
-    public long getNumeroTessera() {
+    public String getNumeroTessera() {
         return numeroTessera;
     }
 

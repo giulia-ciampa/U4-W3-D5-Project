@@ -2,7 +2,6 @@ package giuliaciampa.entities;
 
 import jakarta.persistence.*;
 
-import java.time.LocalDate;
 import java.util.UUID;
 
 @Entity
@@ -26,14 +25,14 @@ public class Catalogo {
     private String titolo;
 
     @Column(name = "anno_pubblicazione")
-    private LocalDate annoPubblicazione;
+    private int annoPubblicazione;
 
     @Column(name = "numero_pagine")
     private int numeroPagine;
 
     //COSTRUTTORE
 
-    public Catalogo(String codiceISBN, String titolo, LocalDate annoPubblicazione, int numeroPagine) {
+    public Catalogo(String codiceISBN, String titolo, int annoPubblicazione, int numeroPagine) {
         this.codiceISBN = codiceISBN;
         this.titolo = titolo;
         this.annoPubblicazione = annoPubblicazione;
@@ -59,7 +58,7 @@ public class Catalogo {
         return titolo;
     }
 
-    public LocalDate getAnnoPubblicazione() {
+    public int getAnnoPubblicazione() {
         return annoPubblicazione;
     }
 
